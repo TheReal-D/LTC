@@ -109,5 +109,5 @@ int main()
     cout << endl
          << "Added up: " << root->sumValue << endl;
 
-    cout << "For Git";
+    cout << "For Real men";
 }
