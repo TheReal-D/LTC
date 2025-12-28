@@ -108,4 +108,6 @@ int main()
     addAll(root);
     cout << endl
          << "Added up: " << root->sumValue << endl;
+
+    cout << "For Git";
 }
