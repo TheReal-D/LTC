@@ -109,5 +109,7 @@ int main()
     cout << endl
          << "Added up: " << root->sumValue << endl;
 
-    cout << "For Real men And Women";
+
+    cout << "For Real men And children";
+
 }
